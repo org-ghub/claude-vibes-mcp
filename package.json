@@ -1,0 +1,32 @@
+{
+  "name": "claude-vibes-mcp",
+  "version": "1.0.0",
+  "description": "Claude Code vibe system — topic-based session organization via MCP",
+  "type": "module",
+  "bin": {
+    "claude-vibes-mcp": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "scripts/"
+  ],
+  "keywords": ["claude", "claude-code", "mcp", "mcp-server", "vibes"],
+  "author": "RajeshPradeshik",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/org-ghub/claude-vibes-mcp.git"
+  },
+  "homepage": "https://github.com/org-ghub/claude-vibes-mcp#readme"
+}
